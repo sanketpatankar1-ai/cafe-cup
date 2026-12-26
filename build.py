@@ -4,6 +4,9 @@ import re,json,shutil,html,collections
 from urllib.parse import urlsplit
 src=Path('cafehuas.framer.website')
 out=Path('dist')
+video=Path('assets/videos/cafe_video.mp4')
+(out/video).parent.mkdir(parents=True,exist_ok=True)
+shutil.copyfile(src/video,out/video)
 images=out/'assets/images'
 images.mkdir(parents=True,exist_ok=True)
 manifest={}

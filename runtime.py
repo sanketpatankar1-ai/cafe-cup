@@ -56,7 +56,7 @@ def install(out,assets):
         name=by_id.get(m[1])
         return '/assets/images/'+name if name else m[0]
     for name in files:
-        text=(cache/name).read_text()
+        text=(cache/name).read_text().replace('https://framerusercontent.com/assets/KKVgRk4IhQBAtfvpZlegcjg2ds.mp4','./assets/videos/cafe_video.mp4')
         text=re.sub(r"""https://framerusercontent.com/images/([\w-]+)\.\w+(?:\?[^\s"'`)]+)?""",photo,text)
         (dest/name).write_text(text)
     return True

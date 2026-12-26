@@ -1,0 +1,25 @@
+{
+  "name": "cafehuas.framer.website",
+  "version": "1.0.0",
+  "description": "",
+  "main": "home.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "gh-pages -d dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sanketpatankar1-ai/cafe-cup.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sanketpatankar1-ai/cafe-cup/issues"
+  },
+  "homepage": "https://github.com/sanketpatankar1-ai/cafe-cup#readme",
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
