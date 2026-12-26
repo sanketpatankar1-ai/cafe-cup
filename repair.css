@@ -102,3 +102,27 @@ article[id^="signature-"] img {max-width:80vw}
 @media(prefers-reduced-motion:reduce){
   .framer-cpnxgg ul.coffee-loop {animation:none;will-change:auto}
 }
+
+/* Mobile hero variants share Framer IDs with hidden desktop elements.
+   Keep settled styles readable even when entrance playback is skipped. */
+@keyframes phone-hero-enter {
+  from { transform:var(--intro-start,translateY(4px)) }
+  to { transform:none }
+}
+@media (max-width:809.98px) and (prefers-reduced-motion:no-preference) {
+  #home-hero [data-phone-intro] {
+    animation:phone-hero-enter 319ms cubic-bezier(.22,1,.36,1) 151ms backwards;
+  }
+  #home-hero [data-phone-intro="60wzjq"] { animation-delay:191ms }
+  #home-hero [data-phone-intro="i0pwm0"] {
+    --intro-start:translateY(3px); animation-duration:269ms; animation-delay:0s;
+  }
+  #home-hero [data-phone-intro="dzrkmg"] {
+    --intro-start:translateY(6px); animation-duration:386ms; animation-delay:101ms;
+  }
+  #home-hero [data-phone-intro="ud7gmk"] {
+    --intro-start:translateY(9px) scale(.86) rotate(-2deg);
+    animation-duration:540ms; animation-delay:61ms;
+    animation-timing-function:cubic-bezier(.34,1.56,.5,1);
+  }
+}
